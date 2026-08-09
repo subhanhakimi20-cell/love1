@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Love Space</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <div id="sparkles" class="sparkles"></div>
+
+  <!-- Lock screen -->
+  <section id="lockscreen" class="lockscreen">
+    <div class="status-bar">
+      <span id="clock">9:41</span>
+      <span class="status-icons">◔ ◔ 100%</span>
+    </div>
+
+    <div class="lock-top">
+      <div class="lock-badge">🔒</div>
+      <h1>Enter Passcode</h1>
+      <p>Private access only</p>
+    </div>
+
+    <div class="dots" id="dots">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <p id="error" class="error"></p>
+
+    <div class="keypad" id="keypad">
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key ghost" data-key="clear">⌫</button>
+      <button class="key" data-key="0">0</button>
+      <button class="key ghost" data-key="submit">↵</button>
+    </div>
+  </section>
+
+  <!-- Main page -->
+  <main id="app" class="app-shell">
+    <section class="hero">
+      <div class="hero-copy glass">
+        <p class="eyebrow">Ayma</p>
+        <h2 style="font-size: 39px;">Let me tell you how in a sky crowded with stars you remain the only moon i see</h2>
+        <p class="lead">
+        How among billions of faces in this world it is only your eyes i search for<br>Allow me tell you how you are the fire that i would reach for without fear of being burned
+        </p>
+
+        <div class="mini-cards">
+          <div class="mini-card">
+            <span>01</span>
+            <strong>Bliss</strong>
+            <small>✨</small>
+          </div>
+          <div class="mini-card">
+            <span>02</span>
+            <strong>Ephoria</strong>
+            <small>🩷</small>
+          </div>
+          <div class="mini-card">
+            <span>03</span>
+            <strong>Yours</strong>
+            <small>🌹</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="heart-scene glass">
+        <div class="heart-wrap">
+          <div class="heart-3d">
+            <div class="heart-text">Ayma</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="romance-row">
+      <article class="quote glass">
+        <h3>Forever feels better with you</h3>
+        <p>
+          I’d choose you in every lifetime—even in the one where you’re a Wi-Fi router, because somehow I’d still be desperately trying to get your connection
+        </p>
+      </article>
+
+      <article class="quote glass">
+        <h3>❤️</h3>
+        <p>
+         In the world fun of sunflowers be my rose🌹
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
